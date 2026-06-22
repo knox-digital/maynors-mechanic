@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maynor’s Mechanic | Auto Repair in Harmans, MD Near Severn</title>
+  <meta name="description" content="Maynor’s Mechanic provides routine maintenance, brake replacements, transmission repairs, and general auto service in Harmans, MD, just a short drive from Severn. Call (240) 374-3009 today." />
+  <style>
+    :root {
+      --navy: #0F172A;
+      --red: #DC2626;
+      --steel: #334155;
+      --light: #F8FAFC;
+      --white: #FFFFFF;
+      --green: #16A34A;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --shadow: 0 20px 50px rgba(15, 23, 42, 0.12);
+      --radius: 22px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      background: var(--light);
+      color: var(--navy);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    .container {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      background: var(--navy);
+      color: var(--white);
+      font-size: 0.9rem;
+      padding: 10px 0;
+    }
+
+    .topbar .container {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 900;
+      font-size: 1.15rem;
+    }
+
+    .logo-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--red), #991B1B);
+      display: grid;
+      place-items: center;
+      color: var(--white);
+      box-shadow: 0 10px 20px rgba(220, 38, 38, 0.25);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--steel);
+    }
+
+    .nav-links a:hover {
+      color: var(--red);
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 0;
+      background: var(--navy);
+      color: var(--white);
+      padding: 10px 13px;
+      border-radius: 12px;
+      cursor: pointer;
+      font-weight: 800;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 20px;
+      border-radius: 999px;
+      border: 0;
+      font-weight: 900;
+      cursor: pointer;
+      transition: 0.25s ease;
+      min-height: 48px;
+    }
+
+    .btn-red {
+      background: var(--red);
+      color: var(--white);
+      box-shadow: 0 14px 30px rgba(220, 38, 38, 0.25);
+    }
+
+    .btn-red:hover {
+      transform: translateY(-2px);
+      background: #B91C1C;
+    }
+
+    .btn-dark {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .btn-dark:hover {
+      transform: translateY(-2px);
+      background: #020617;
+    }
+
+    .btn-outline {
+      background: var(--white);
+      color: var(--navy);
+      border: 1px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      transform: translateY(-2px);
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at top right, rgba(220, 38, 38, 0.18), transparent 35%),
+        linear-gradient(135deg, #0F172A 0%, #1E293B 55%, #111827 100%);
+      color: var(--white);
+      padding: 86px 0 60px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      font-weight: 800;
+      font-size: 0.9rem;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.4rem, 6vw, 4.8rem);
+      line-height: 1;
+      letter-spacing: -0.06em;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      color: #CBD5E1;
+      font-size: 1.15rem;
+      max-width: 680px;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+
+    .hero-note {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      color: #E2E8F0;
+      font-size: 0.95rem;
+    }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 32px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .shop-visual {
+      min-height: 420px;
+      border-radius: 26px;
+      background:
+        linear-gradient(rgba(15, 23, 42, 0.18), rgba(15, 23, 42, 0.7)),
+        linear-gradient(135deg, #475569, #111827);
+      display: flex;
+      align-items: flex-end;
+      padding: 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .shop-visual::before {
+      content: "";
+      position: absolute;
+      inset: 35px;
+      border: 2px dashed rgba(255, 255, 255, 0.22);
+      border-radius: 22px;
+    }
+
+    .visual-label {
+      position: relative;
+      background: rgba(15, 23, 42, 0.86);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 20px;
+      padding: 18px;
+      width: 100%;
+    }
+
+    .section {
+      padding: 82px 0;
+    }
+
+    .section-title {
+      max-width: 760px;
+      margin-bottom: 34px;
+    }
+
+    .section-title.center {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .section-title span {
+      color: var(--red);
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 0.78rem;
+    }
+
+    .section-title h2 {
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      line-height: 1.08;
+      letter-spacing: -0.045em;
+      margin: 8px 0 14px;
+    }
+
+    .section-title p {
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .badges {
+      margin-top: -34px;
+      position: relative;
+      z-index: 10;
+    }
+
+    .badge-grid {
+      background: var(--white);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .badge {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px;
+      border-radius: 16px;
+      background: var(--light);
+      font-weight: 900;
+    }
+
+    .icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: rgba(220, 38, 38, 0.1);
+      color: var(--red);
+      flex: none;
+      font-weight: 900;
+    }
+
+    .about-grid,
+    .contact-grid,
+    .quote-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .panel {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    .image-placeholder {
+      min-height: 360px;
+      border-radius: var(--radius);
+      background:
+        linear-gradient(rgba(15, 23, 42, 0.1), rgba(15, 23, 42, 0.65)),
+        linear-gradient(135deg, #CBD5E1, #475569);
+      display: grid;
+      place-items: center;
+      color: var(--white);
+      text-align: center;
+      padding: 26px;
+      overflow: hidden;
+    }
+
+    .services-grid,
+    .why-grid,
+    .review-grid,
+    .area-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.05);
+      transition: 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      margin: 14px 0 10px;
+      font-size: 1.2rem;
+    }
+
+    .card p,
+    .card li {
+      color: var(--muted);
+    }
+
+    .projects {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .projects .section-title p {
+      color: #CBD5E1;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .project-card {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .project-img {
+      height: 190px;
+      background:
+        linear-gradient(rgba(220, 38, 38, 0.12), rgba(15, 23, 42, 0.55)),
+        linear-gradient(135deg, #64748B, #1E293B);
+      display: grid;
+      place-items: center;
+      color: #E2E8F0;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .project-card div:last-child {
+      padding: 22px;
+    }
+
+    .sample-label {
+      display: inline-block;
+      color: var(--green);
+      font-weight: 900;
+      font-size: 0.78rem;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .faq {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+
+    .faq-button {
+      width: 100%;
+      border: 0;
+      background: transparent;
+      padding: 20px;
+      text-align: left;
+      font-weight: 900;
+      color: var(--navy);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      font-size: 1rem;
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 20px 20px;
+      color: var(--muted);
+    }
+
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+
+    .quote {
+      background:
+        radial-gradient(circle at top right, rgba(220, 38, 38, 0.14), transparent 32%),
+        var(--white);
+    }
+
+    form {
+      display: grid;
+      gap: 14px;
+    }
+
+    label {
+      font-weight: 900;
+      font-size: 0.92rem;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      font: inherit;
+      background: var(--white);
+      color: var(--navy);
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: 3px solid rgba(220, 38, 38, 0.18);
+      border-color: var(--red);
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 16px;
+      border-radius: 18px;
+      background: var(--light);
+      border: 1px solid var(--border);
+    }
+
+    footer {
+      background: #020617;
+      color: var(--white);
+      padding: 46px 0 90px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr 0.8fr;
+      gap: 30px;
+    }
+
+    footer p,
+    footer a {
+      color: #CBD5E1;
+    }
+
+    footer a:hover {
+      color: var(--white);
+    }
+
+    .mobile-call {
+      position: fixed;
+      left: 16px;
+      right: 16px;
+      bottom: 16px;
+      z-index: 1200;
+      display: none;
+      box-shadow: 0 18px 36px rgba(22, 163, 74, 0.28);
+      background: var(--green);
+      color: var(--white);
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid,
+      .about-grid,
+      .contact-grid,
+      .quote-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .badge-grid,
+      .services-grid,
+      .why-grid,
+      .review-grid,
+      .area-grid,
+      .project-grid,
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .nav-links {
+        position: absolute;
+        left: 16px;
+        right: 16px;
+        top: 86px;
+        background: var(--white);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 18px;
+        flex-direction: column;
+        align-items: stretch;
+        display: none;
+        box-shadow: var(--shadow);
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .section {
+        padding: 64px 0;
+      }
+
+      .hero {
+        padding: 64px 0 52px;
+      }
+
+      .badge-grid,
+      .services-grid,
+      .why-grid,
+      .review-grid,
+      .area-grid,
+      .project-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      .shop-visual,
+      .image-placeholder {
+        min-height: 300px;
+      }
+
+      .mobile-call {
+        display: inline-flex;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <span>Auto repair Harmans MD • Mechanic near Severn MD</span>
+      <a href="tel:2403743009">Call (240) 374-3009</a>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" aria-label="Maynor’s Mechanic home">
+        <span class="logo-mark">MM</span>
+        <span>Maynor’s Mechanic</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu">Menu</button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-red" href="tel:2403743009">Call Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Local Auto Repair in Harmans, MD</div>
+          <h1>Reliable Auto Repair in Harmans, MD</h1>
+          <p>From routine maintenance to brake replacements and transmission repairs, Maynor’s Mechanic provides dependable auto service for drivers in Harmans, Severn, and nearby Maryland communities.</p>
+          <div class="hero-actions">
+            <a class="btn btn-red" href="tel:2403743009">Call Now</a>
+            <a class="btn btn-outline" href="#quote">Request a Quote</a>
+          </div>
+          <div class="hero-note">
+            <strong>✓</strong>
+            <span>Conveniently located at 1229 Old Dorsey Rd, Harmans, MD 21076.</span>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="shop-visual">
+            <!-- Replace this placeholder with a real shop, bay, vehicle, or mechanic image later. -->
+            <div class="visual-label">
+              <strong>Professional Shop Image Placeholder</strong>
+              <p>Use a real exterior photo, service bay photo, or mechanic-at-work image here when available.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="badges">
+      <div class="container">
+        <div class="badge-grid">
+          <div class="badge"><span class="icon">✓</span> Local Shop Feel</div>
+          <div class="badge"><span class="icon">☎</span> Easy Phone Contact</div>
+          <div class="badge"><span class="icon">⚙</span> General Auto Service</div>
+          <div class="badge"><span class="icon">📍</span> Near Severn, MD</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div>
+          <div class="section-title">
+            <span>About the Shop</span>
+            <h2>Practical, reliable car repair Harmans MD drivers can call for.</h2>
+          </div>
+          <p>Maynor’s Mechanic is a local auto repair shop located at 1229 Old Dorsey Rd in Harmans, Maryland. Just a short drive from Severn, the shop provides practical, reliable auto repair services for drivers who need their vehicles maintained and repaired without unnecessary confusion.</p>
+          <br />
+          <p>Whether you need routine maintenance, brake work, transmission service, or general auto repairs, Maynor’s Mechanic is built around helping local drivers stay safe and confident on the road.</p>
+          <br />
+          <a class="btn btn-dark" href="tel:2403743009">Call (240) 374-3009</a>
+        </div>
+
+        <div class="image-placeholder">
+          <!-- Replace this placeholder with a real photo of Maynor’s Mechanic later. -->
+          <div>
+            <h3>Real Shop Photo Goes Here</h3>
+            <p>Use real images later to build trust and improve conversions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-title center">
+          <span>Services</span>
+          <h2>Auto repair near Severn MD for everyday vehicle needs.</h2>
+          <p>Clear service options for maintenance, brakes, transmission concerns, and general auto service Harmans MD drivers can understand.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="card">
+            <div class="icon">⚙</div>
+            <h3>Routine Maintenance</h3>
+            <p>Keep your vehicle running smoothly with regular maintenance services that help prevent bigger problems down the road.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">🛑</div>
+            <h3>Brake Replacements</h3>
+            <p>If your brakes are squeaking, grinding, vibrating, or taking longer to stop, Maynor’s Mechanic can help inspect and replace worn brake parts.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">🔧</div>
+            <h3>Transmission Repairs</h3>
+            <p>Transmission problems can become expensive fast. Get your vehicle checked if you notice slipping, rough shifting, leaks, or unusual noises.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">🚗</div>
+            <h3>General Auto Service</h3>
+            <p>From everyday repairs to vehicle concerns that need a mechanic’s eye, Maynor’s Mechanic provides general auto service for local drivers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title center">
+          <span>Why Choose Us</span>
+          <h2>A simple, no-confusion mechanic Harmans MD drivers can contact easily.</h2>
+        </div>
+
+        <div class="why-grid">
+          <div class="card"><div class="icon">📍</div><h3>Convenient Location</h3><p>Located in Harmans, MD, just a short drive from Severn.</p></div>
+          <div class="card"><div class="icon">📋</div><h3>Clear Services</h3><p>Routine maintenance, brakes, transmission repairs, and general auto service.</p></div>
+          <div class="card"><div class="icon">☎</div><h3>Easy Contact</h3><p>Call directly to ask about your vehicle issue.</p></div>
+          <div class="card"><div class="icon">🤝</div><h3>Local Shop Feel</h3><p>A practical local option for nearby Maryland drivers.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects">
+      <div class="container">
+        <div class="section-title center">
+          <span>Project-Style Placeholders</span>
+          <h2>Visual sections ready for real repair photos later.</h2>
+          <p>These placeholders keep the website polished now while making it easy to add real shop images, brake work photos, or vehicle service images later.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-img">Before Photo Placeholder</div>
+            <div>
+              <h3>Brake Service Example</h3>
+              <p>Placeholder area for a future brake replacement project image and short description.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-img">Service Bay Placeholder</div>
+            <div>
+              <h3>Routine Maintenance Example</h3>
+              <p>Placeholder area for future oil change, inspection, or maintenance photos.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-img">After Photo Placeholder</div>
+            <div>
+              <h3>General Repair Example</h3>
+              <p>Placeholder area for future general auto repair or vehicle diagnostic images.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-title center">
+          <span>Sample Reviews</span>
+          <h2>Placeholder testimonials clearly marked as samples.</h2>
+          <p>Replace these with real customer reviews only after they are confirmed.</p>
+        </div>
+
+        <div class="review-grid">
+          <article class="card">
+            <span class="sample-label">Sample Review</span>
+            <p>“The shop was easy to contact and helped me understand what my vehicle needed.”</p>
+          </article>
+
+          <article class="card">
+            <span class="sample-label">Sample Review</span>
+            <p>“Convenient location near Severn and a simple process from call to service.”</p>
+          </article>
+
+          <article class="card">
+            <span class="sample-label">Sample Review</span>
+            <p>“Helpful option for maintenance, brakes, and general vehicle concerns.”</p>
+          </article>
+
+          <article class="card">
+            <span class="sample-label">Sample Review</span>
+            <p>“Professional experience and clear communication about the next step.”</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="areas">
+      <div class="container">
+        <div class="section-title center">
+          <span>Service Area</span>
+          <h2>Auto repair Harmans MD drivers can reach from nearby communities.</h2>
+          <p>Maynor’s Mechanic is located in Harmans, MD, just a short drive from Severn. The shop is also convenient for drivers in nearby areas such as Hanover, Glen Burnie, Linthicum Heights, Odenton, Jessup, and Elkridge.</p>
+        </div>
+
+        <div class="area-grid">
+          <div class="card">Harmans, MD</div>
+          <div class="card">Severn, MD</div>
+          <div class="card">Hanover, MD</div>
+          <div class="card">Glen Burnie, MD</div>
+          <div class="card">Linthicum Heights, MD</div>
+          <div class="card">Odenton, MD</div>
+          <div class="card">Jessup, MD</div>
+          <div class="card">Elkridge, MD</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-title center">
+          <span>FAQ</span>
+          <h2>Common questions about Maynor’s Mechanic.</h2>
+        </div>
+
+        <div class="faq">
+          <div class="faq-item active">
+            <button class="faq-button">Where is Maynor’s Mechanic located?<span>+</span></button>
+            <div class="faq-answer">Maynor’s Mechanic is located at 1229 Old Dorsey Rd, Harmans, MD 21076.</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-button">Is Maynor’s Mechanic near Severn, MD?<span>+</span></button>
+            <div class="faq-answer">Yes. Maynor’s Mechanic is just a short drive from Severn, MD.</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-button">What services does Maynor’s Mechanic offer?<span>+</span></button>
+            <div class="faq-answer">The shop provides routine maintenance, brake replacements, transmission repairs, and general auto service.</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-button">Can I call to ask about my vehicle issue?<span>+</span></button>
+            <div class="faq-answer">Yes. You can call Maynor’s Mechanic at (240) 374-3009.</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-button">Does Maynor’s Mechanic handle brake problems?<span>+</span></button>
+            <div class="faq-answer">Yes. Brake replacements are one of the listed services.</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-button">Does the shop work on transmission problems?<span>+</span></button>
+            <div class="faq-answer">Yes. Maynor’s Mechanic offers transmission repair services.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section quote" id="quote">
+      <div class="container quote-grid">
+        <div>
+          <div class="section-title">
+            <span>Request a Quote</span>
+            <h2>Tell Maynor’s Mechanic what is going on with your vehicle.</h2>
+            <p>This form is designed for lead generation. On GitHub Pages, connect it later to Formspree, Netlify Forms, Basin, or another form service.</p>
+          </div>
+          <a class="btn btn-red" href="tel:2403743009">Prefer to call? Tap here</a>
+        </div>
+
+        <form class="panel" onsubmit="event.preventDefault(); alert('Thanks! This demo form needs to be connected to a form service before it can send messages.');">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+          </div>
+
+          <div>
+            <label for="phone">Phone Number</label>
+            <input id="phone" name="phone" type="tel" placeholder="Your phone number" required />
+          </div>
+
+          <div>
+            <label for="service">Service Needed</label>
+            <select id="service" name="service" required>
+              <option value="">Choose a service</option>
+              <option>Routine Maintenance</option>
+              <option>Brake Replacement</option>
+              <option>Transmission Repair</option>
+              <option>General Auto Service</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="message">Vehicle Issue</label>
+            <textarea id="message" name="message" placeholder="Briefly describe what is happening with your vehicle"></textarea>
+          </div>
+
+          <button class="btn btn-red" type="submit">Request a Quote</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <div class="section-title">
+            <span>Contact</span>
+            <h2>Call Maynor’s Mechanic for mechanic near Severn MD service questions.</h2>
+            <p>For brake replacement Harmans MD, transmission repair Harmans MD, routine maintenance, and general auto service, contact the shop directly.</p>
+          </div>
+
+          <div class="contact-list">
+            <div class="contact-item"><span class="icon">☎</span><div><strong>Phone</strong><br /><a href="tel:2403743009">(240) 374-3009</a></div></div>
+            <div class="contact-item"><span class="icon">📍</span><div><strong>Address</strong><br />1229 Old Dorsey Rd, Harmans, MD 21076</div></div>
+            <div class="contact-item"><span class="icon">🚗</span><div><strong>Nearby</strong><br />Just a short drive from Severn, MD</div></div>
+          </div>
+        </div>
+
+        <div class="image-placeholder">
+          <!-- Replace this placeholder with an embedded map screenshot or real exterior image later. -->
+          <div>
+            <h3>Map / Exterior Placeholder</h3>
+            <p>Add a real Google map embed or shop exterior image after confirming business profile details.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <div class="logo">
+          <span class="logo-mark">MM</span>
+          <span>Maynor’s Mechanic</span>
+        </div>
+        <br />
+        <p>Local auto repair in Harmans, MD for routine maintenance, brake replacements, transmission repairs, and general auto service.</p>
+      </div>
+
+      <div>
+        <h3>Services</h3>
+        <p>Routine Maintenance</p>
+        <p>Brake Replacements</p>
+        <p>Transmission Repairs</p>
+        <p>General Auto Service</p>
+      </div>
+
+      <div>
+        <h3>Contact</h3>
+        <p>1229 Old Dorsey Rd</p>
+        <p>Harmans, MD 21076</p>
+        <p><a href="tel:2403743009">(240) 374-3009</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="btn mobile-call" href="tel:2403743009">Call Maynor’s Mechanic</a>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+      });
+    });
+
+    document.querySelectorAll(".faq-button").forEach(button => {
+      button.addEventListener("click", () => {
+        const item = button.parentElement;
+        item.classList.toggle("active");
+      });
+    });
+  </script>
+</body>
+</html>
